@@ -26,6 +26,10 @@
   "thumbnail": "thumbnail.webp",
   "images": [
     {
+      "src": "Space_3.webp",
+      "alt": "Nube planter in a collaborative office, adding greenery and a movable spatial boundary."
+    },
+    {
       "src": "White_1.webp",
       "alt": "Nube mobile whiteboard shown in a collaborative workspace, with Tempest Shimmer Staron base and integrated planter."
     },
@@ -48,10 +52,6 @@
     {
       "src": "Space_2.webp",
       "alt": "Nube mobile planter with greenery, designed to divide an open workspace."
-    },
-    {
-      "src": "Space_3.webp",
-      "alt": "Nube planter in a collaborative office, adding greenery and a movable spatial boundary."
     },
     {
       "src": "Space_4.webp",
