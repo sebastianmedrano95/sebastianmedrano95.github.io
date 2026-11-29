@@ -1,0 +1,77 @@
+{
+  "slug": "nube",
+  "title": "Nube",
+  "pageTitle": "Nube · Mobile Whiteboard & Planter",
+  "year": "2026",
+  "credits": "Designer: Sebastian Medrano · Material: Staron Tempest Shimmer (FR148) · Tools: SolidWorks and Blender · Award: Staron Design Award Concept 2026 winner.",
+  "description": [
+    "Nube is an award-winning mobile whiteboard and planter system designed to bring communication, acoustic comfort and greenery into shared spaces. Recognised as one of two winners of the 2026 Staron Design Award Concept, the project explores a more versatile role for solid surface material in workplace furniture.",
+    "The whiteboard turns through 180 degrees to shift from a practical writing surface to a fabric-covered acoustic panel with internal sound-absorbing foam. Its mobile base makes it easy to reposition as a room divider in offices, studios and learning environments. A matching planter adds greenery and creates another movable boundary, giving teams a flexible way to shape their space.",
+    "Tempest Shimmer (FR148) Staron solid surface forms the whiteboard base and detailing, as well as the bases of the mobile and internal planter. Its thermoformability and suitability for CNC machining open possibilities beyond conventional benchtop applications. Developed in SolidWorks and Blender, Nube brings the material together with a tubular metal structure, textile and acoustic foam in a system that could grow into a wider family of workplace furniture.",
+    "Nube treats Staron as a foundation for the product, rather than only as a benchtop surface. Its seamless joints, thermoforming potential and CNC-ready fabrication invite further exploration across workplace and learning furniture—from desks and student tables to a broader modular system. The project was developed in SolidWorks and Blender without AI."
+  ],
+  "tags": [
+    "product design",
+    "industrial design",
+    "furniture",
+    "workspace",
+    "whiteboard",
+    "acoustic design",
+    "space divider",
+    "planter",
+    "Staron",
+    "SolidWorks",
+    "Blender"
+  ],
+  "thumbnail": "thumbnail.webp",
+  "images": [
+    {
+      "src": "White_1.webp",
+      "alt": "Nube mobile whiteboard shown in a collaborative workspace, with Tempest Shimmer Staron base and integrated planter."
+    },
+    {
+      "src": "White_2.webp",
+      "alt": "Nube mobile whiteboard from the writing side, showing the whiteboard surface and sculptural base."
+    },
+    {
+      "src": "White_3.webp",
+      "alt": "Nube viewed from the fabric side, showing the acoustic panel designed to soften sound."
+    },
+    {
+      "src": "White_4.webp",
+      "alt": "Close view of Nube’s fabric acoustic panel and the frame joining the two functional sides."
+    },
+    {
+      "src": "White_5.webp",
+      "alt": "Nube mobile whiteboard rotated to reveal its reversible writing and acoustic functions."
+    },
+    {
+      "src": "Space_2.webp",
+      "alt": "Nube mobile planter with greenery, designed to divide an open workspace."
+    },
+    {
+      "src": "Space_3.webp",
+      "alt": "Nube planter in a collaborative office, adding greenery and a movable spatial boundary."
+    },
+    {
+      "src": "Space_4.webp",
+      "alt": "Detail of Nube’s mobile planter and Tempest Shimmer Staron base."
+    },
+    {
+      "src": "Space_5.webp",
+      "alt": "Nube whiteboard and planter shown together as a flexible space division system."
+    }
+  ],
+  "pressLinks": [
+    {
+      "publisher": "Austaron Surfaces",
+      "title": "Staron Design Award Concept 2026 — Nube winner announcement",
+      "url": "https://www.facebook.com/austaronsurfaces/posts/sebastian-medrano-is-one-of-two-staron-design-award-concept-winners-for-2026-his/1972593647448134/"
+    },
+    {
+      "publisher": "Austaron Surfaces",
+      "title": "Nube project feature",
+      "url": "https://www.instagram.com/p/DfqTNWFl2rO/"
+    }
+  ]
+}
